@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Bandwidth Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>📡 Network Monitoring Dashboard</h1>
+
+<div class="cards">
+    <div>Users: <span id="users"></span></div>
+    <div>Traffic: <span id="traffic"></span></div>
+    <div>Status: <span id="status"></span></div>
+</div>
+
+<div class="cards">
+    <div>Round Robin: <span id="rr"></span> Mbps</div>
+    <div>Priority: <span id="pr"></span> Mbps</div>
+</div>
+
+<div class="cards">
+    <div>Latency: <span id="latency"></span> ms</div>
+    <div>Packet Loss: <span id="loss"></span>%</div>
+</div>
+
+<canvas id="chart"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="/static/dashboard.js"></script>
+
+</body>
+</html>
